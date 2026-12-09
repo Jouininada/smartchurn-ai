@@ -9,3 +9,5 @@ uvicorn
 joblib
 prefect
 dvc
+pytest
+httpx
