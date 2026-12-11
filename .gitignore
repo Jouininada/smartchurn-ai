@@ -6,4 +6,4 @@ __pycache__/
 *.pyc
 *:Zone.Identifier
 .ipynb_checkpoints/
-models/
+models/*.pkl
